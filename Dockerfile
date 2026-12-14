@@ -1,4 +1,4 @@
-ARG LIMESURVEY_BASE=martialblog/limesurvey:7-apache@sha256:ea9fe6403c5ee008ac874770ac11d2a54463d891de2a6dfcab93cf642cdd1e64
+ARG LIMESURVEY_BASE=martialblog/limesurvey:7-apache@sha256:f07a57eea7f1d93d78dcebae12c2808c2b0614508a1fdb8dc7f580a2150d051c
 
 # Build the plugin in a throwaway stage so the runtime image stays smaller.
 FROM ${LIMESURVEY_BASE} AS plugin-builder
